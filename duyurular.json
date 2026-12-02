@@ -341,6 +341,11 @@
   "fen.marmara.edu.tr": {
     "sayfa": [
       {
+        "baslik": "Doç. Dr. Caner DEĞER’e 2026 TÜBA-GEBİP Ödülü",
+        "tarih": "01.12.2026",
+        "link": "https://fen.marmara.edu.tr/notice/doc-dr-caner-degere-2026-tuba-gebip-odulu"
+      },
+      {
         "baslik": "2026–2027 Güz Yarıyılı Ara Sınav Mazeret Başvuruları",
         "tarih": "08.11.2026",
         "link": "https://fen.marmara.edu.tr/notice/2026-2027-guz-yariyili-ara-sinav-mazeret-basvurulari"
@@ -349,6 +354,11 @@
         "baslik": "2026–2027 Akademik Yılı Türkiye Bursları Başarı Burs Programı",
         "tarih": "06.11.2026",
         "link": "https://fen.marmara.edu.tr/notice/2026-2027-akademik-yili-turkiye-burslari-basari-burs-programi"
+      },
+      {
+        "baslik": "Prof. Dr. Emrah ÇAKMAKÇI’nın Uluslararası Proje Başarısı",
+        "tarih": "03.11.2026",
+        "link": "https://fen.marmara.edu.tr/notice/prof-dr-emrah-cakmakcinin-uluslararasi-proje-basarisi"
       },
       {
         "baslik": "Ortak Zorunlu Dersler Ara Sınav Takvimi ve Derslik Dağılımları",
@@ -404,16 +414,6 @@
         "baslik": "MCWA 2026 Matematik Bölümümüz Ev Sahipliğinde Gerçekleştirildi",
         "tarih": "10.09.2026",
         "link": "https://fen.marmara.edu.tr/notice/mcwa-2026-matematik-bolumumuz-ev-sahipliginde-gerceklestirildi"
-      },
-      {
-        "baslik": "2026–2027 TEV Üniversite Eğitim Bursu Başvuruları",
-        "tarih": "09.09.2026",
-        "link": "https://fen.marmara.edu.tr/notice/2026-2027-tev-universite-egitim-bursu-basvurulari"
-      },
-      {
-        "baslik": "IV. Uluslararası KBRN Kongresi",
-        "tarih": "07.09.2026",
-        "link": "https://fen.marmara.edu.tr/notice/iv-uluslararasi-kbrn-kongresi"
       }
     ],
     "gecmis": {
@@ -422,7 +422,9 @@
       "https://oidb.marmara.edu.tr/notice/2026-yks-sonucu-universitemize-kayit-islemleri": "2026-10-22",
       "https://oidb.marmara.edu.tr/notice/2026-2027-egitim-ogretim-yili-guz-donemi-kurumlar-arasi-ve-kurum-ici-yatay-gecis-sonuc-ilani-ve-kayit-islemleri": "2026-11-11",
       "https://fen.marmara.edu.tr/notice/fakultemiz-icbme-2026da-uluslararasi-basariyla-temsil-edildi": "2026-11-16",
-      "https://fen.marmara.edu.tr/notice/icms-2026-matematik-bolumumuz-ev-sahipliginde-gerceklestirildi": "2026-11-19"
+      "https://fen.marmara.edu.tr/notice/icms-2026-matematik-bolumumuz-ev-sahipliginde-gerceklestirildi": "2026-11-19",
+      "https://fen.marmara.edu.tr/notice/2026-2027-tev-universite-egitim-bursu-basvurulari": "2026-12-02",
+      "https://fen.marmara.edu.tr/notice/iv-uluslararasi-kbrn-kongresi": "2026-12-02"
     }
   },
   "kariyermerkezi.marmara.edu.tr": {
