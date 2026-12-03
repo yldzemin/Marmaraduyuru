@@ -430,9 +430,19 @@
   "kariyermerkezi.marmara.edu.tr": {
     "sayfa": [
       {
-        "baslik": "Boyner olarak, Türkiye genelindeki mağazalarımızda görevlendirilmek üzere Part Time ekip arkadaşları arıyoruz.",
+        "baslik": "Sabancı Üni. Bilişim Günleri 2026 Etkinlik Duyurusu",
+        "tarih": "02.12.2026",
+        "link": "https://kariyermerkezi.marmara.edu.tr/notice/sabanci-uni-bilisim-gunleri-2026-etkinlik-duyurusu"
+      },
+      {
+        "baslik": "Turkcell Yarının Teknoloji Liderlerini Konuşuyoruz Webinar'ı",
+        "tarih": "02.12.2026",
+        "link": "https://kariyermerkezi.marmara.edu.tr/notice/turkcell-yarinin-teknoloji-liderlerini-konusuyoruz-webinari"
+      },
+      {
+        "baslik": "Boyner Firmasının Öğrencilerimiz için Part Time İş Fırsatları Hk.",
         "tarih": "27.11.2026",
-        "link": "https://kariyermerkezi.marmara.edu.tr/notice/boyner-olarak-turkiye-genelindeki-magazalarimizda-gorevlendirilmek-uzere-part-time-ekip-arkadaslari-ariyoruz"
+        "link": "https://kariyermerkezi.marmara.edu.tr/notice/boyner-firmasinin-ogrencilerimiz-icin-part-time-is-firsatlari-hk"
       },
       {
         "baslik": "Mavili Elektronik Dış Ticaret Personel İlanı Hk.",
@@ -493,16 +503,6 @@
         "baslik": "Horizon@BCG Türkiye Kariyer Programı Başvuruları",
         "tarih": "19.11.2026",
         "link": "https://kariyermerkezi.marmara.edu.tr/notice/horizon-at-bcg-turkiye-kariyer-programi-basvurulari"
-      },
-      {
-        "baslik": "Kros Elektronik - Excel Dryer Türkiye Staj Duyurusu",
-        "tarih": "19.11.2026",
-        "link": "https://kariyermerkezi.marmara.edu.tr/notice/kros-elektronik-excel-dryer-turkiye-staj-duyurusu"
-      },
-      {
-        "baslik": "Gönüllü Stajyer Başvuruları Türkiye Disleksi Vakfı",
-        "tarih": "19.11.2026",
-        "link": "https://kariyermerkezi.marmara.edu.tr/notice/gonullu-stajyer-basvurulari-turkiye-disleksi-vakfi"
       }
     ],
     "gecmis": {
@@ -562,7 +562,10 @@
       "https://kariyermerkezi.marmara.edu.tr/notice/turkcell-yarinin-teknoloji-liderleri-3-sezon-duyurusu": "2026-11-25",
       "https://kariyermerkezi.marmara.edu.tr/notice/canovate-bilgisayar-muhendisi-ilani": "2026-11-27",
       "https://kariyermerkezi.marmara.edu.tr/notice/ihale-yazilim-stajyeri-ve-kurumsal-satis-yoneticisi-ilanlari": "2026-11-27",
-      "https://kariyermerkezi.marmara.edu.tr/notice/ispanyolca-ve-italyanca-turist-rehberi-ilani": "2026-11-27"
+      "https://kariyermerkezi.marmara.edu.tr/notice/ispanyolca-ve-italyanca-turist-rehberi-ilani": "2026-11-27",
+      "https://kariyermerkezi.marmara.edu.tr/notice/boyner-olarak-turkiye-genelindeki-magazalarimizda-gorevlendirilmek-uzere-part-time-ekip-arkadaslari-ariyoruz": "2026-12-03",
+      "https://kariyermerkezi.marmara.edu.tr/notice/gonullu-stajyer-basvurulari-turkiye-disleksi-vakfi": "2026-12-03",
+      "https://kariyermerkezi.marmara.edu.tr/notice/kros-elektronik-excel-dryer-turkiye-staj-duyurusu": "2026-12-03"
     }
   },
   "mitto.marmara.edu.tr": {
@@ -1121,6 +1124,11 @@
   },
   "www.marmara.edu.tr": {
     "sayfa": [
+      {
+        "baslik": "Milli Teknoloji Uzmanlık Programları Başlıyor",
+        "tarih": "02.12.2026",
+        "link": "https://www.marmara.edu.tr/dosya/www/toplumail/2026/ARALIK26/Duyuru.jpeg?_t=1796208010"
+      },
       {
         "baslik": "Akademik İlan",
         "tarih": "24.11.2026",
