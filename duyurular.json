@@ -432,6 +432,21 @@
   "kariyermerkezi.marmara.edu.tr": {
     "sayfa": [
       {
+        "baslik": "LCW Dream Mimari Konsept Tasarım Yarışması",
+        "tarih": "14.12.2026",
+        "link": "https://kariyermerkezi.marmara.edu.tr/notice/lcw-dream-mimari-konsept-tasarim-yarismasi"
+      },
+      {
+        "baslik": "Türkiye Disleksi Vakfı (TÜDİV) | Gönüllü Stajyer Duyurusu",
+        "tarih": "14.12.2026",
+        "link": "https://kariyermerkezi.marmara.edu.tr/notice/turkiye-disleksi-vakfi-tudiv-gonullu-stajyer-duyurusu"
+      },
+      {
+        "baslik": "Turkcell Yarının Teknoloji Liderleri Yarışması",
+        "tarih": "14.12.2026",
+        "link": "https://kariyermerkezi.marmara.edu.tr/notice/turkcell-yarinin-teknoloji-liderleri-yarismasi"
+      },
+      {
         "baslik": "Kariyer Merkezi - Burda Bebek Etkinlik Duyurusu",
         "tarih": "07.12.2026",
         "link": "https://kariyermerkezi.marmara.edu.tr/notice/kariyer-merkezi-burda-bebek-etkinlik-duyurusu"
@@ -490,21 +505,6 @@
         "baslik": "Beyçelik Gestamp Staj Programı",
         "tarih": "25.11.2026",
         "link": "https://kariyermerkezi.marmara.edu.tr/notice/beycelik-gestamp-staj-programi"
-      },
-      {
-        "baslik": "ASELSAN a Yetenek 3 Programı Başvuru",
-        "tarih": "25.11.2026",
-        "link": "https://kariyermerkezi.marmara.edu.tr/notice/aselsan-a-yetenek-3-programi-basvuru"
-      },
-      {
-        "baslik": "Birbirini Geliştiren Kadınlar Programı",
-        "tarih": "24.11.2026",
-        "link": "https://kariyermerkezi.marmara.edu.tr/notice/birbirini-gelistiren-kadinlar-programi"
-      },
-      {
-        "baslik": "Women in Energy Days",
-        "tarih": "24.11.2026",
-        "link": "https://kariyermerkezi.marmara.edu.tr/notice/women-in-energy-days"
       }
     ],
     "gecmis": {
@@ -572,7 +572,10 @@
       "https://kariyermerkezi.marmara.edu.tr/notice/horizon-at-bcg-turkiye-kariyer-programi-basvurulari": "2026-12-04",
       "https://kariyermerkezi.marmara.edu.tr/notice/turk-telekom-genc-muhendisler-programi": "2026-12-04",
       "https://kariyermerkezi.marmara.edu.tr/notice/yeo-purchasing-specialist-ilani": "2026-12-04",
-      "https://kariyermerkezi.marmara.edu.tr/notice/13-inovasyon-yarismasi-basvuru": "2026-12-08"
+      "https://kariyermerkezi.marmara.edu.tr/notice/13-inovasyon-yarismasi-basvuru": "2026-12-08",
+      "https://kariyermerkezi.marmara.edu.tr/notice/aselsan-a-yetenek-3-programi-basvuru": "2026-12-15",
+      "https://kariyermerkezi.marmara.edu.tr/notice/birbirini-gelistiren-kadinlar-programi": "2026-12-15",
+      "https://kariyermerkezi.marmara.edu.tr/notice/women-in-energy-days": "2026-12-15"
     }
   },
   "mitto.marmara.edu.tr": {
@@ -1152,16 +1155,6 @@
         "link": "https://www.marmara.edu.tr/dosya/www/toplumail/2026/ARALIK26/Duyuru.jpeg?_t=1796208010"
       },
       {
-        "baslik": "Erasmus+ Program Ülkeleri (Avrupa içi KA131) Personel Ders Verme ve Eğitim Alma Hareketlilikleri Başvuruları",
-        "tarih": "12.11.2026",
-        "link": "https://www.marmara.edu.tr/notice/erasmus-program-ulkeleri-avrupa-ici-ka131-personel-ders-verme-ve-egitim-alma-hareketlilikleri-basvurulari-2"
-      },
-      {
-        "baslik": "Ulusal Staj Programı 2027 Başvuruları Başladı",
-        "tarih": "30.10.2026",
-        "link": "https://www.marmara.edu.tr/notice/ulusal-staj-programi-2027-basvurulari-basladi"
-      },
-      {
         "baslik": "7592 Sayılı Kanun Kapsamında Üniversitemize Af Yatay Geçiş İşlemleri",
         "tarih": "24.09.2026",
         "link": "https://oidb.marmara.edu.tr/notice/7592-sayili-kanun-kapsaminda-universitemize-af-yatay-gecis-islemleri"
@@ -1209,7 +1202,9 @@
       "https://oidb.marmara.edu.tr/notice/2026-yks-kapsaminda-spor-bilimleri-icin-ozel-yetenek-sinavi-ozyesyerlestirme-kayit-islemleri": "2026-10-21",
       "https://bidb.marmara.edu.tr/notice/php-ve-nodejs-guvenlik-aciklarina-iliskin-bilgilendirme": "2026-11-01",
       "https://www.marmara.edu.tr/notice/akademik-ilan-36": "2026-12-08",
-      "https://www.marmara.edu.tr/notice/erasmus-ogrenci-ogrenim-ve-staj-hareketlilikleri-yabanci-dil-yeterlilik-sinavi-1": "2026-12-12"
+      "https://www.marmara.edu.tr/notice/erasmus-ogrenci-ogrenim-ve-staj-hareketlilikleri-yabanci-dil-yeterlilik-sinavi-1": "2026-12-12",
+      "https://www.marmara.edu.tr/notice/erasmus-program-ulkeleri-avrupa-ici-ka131-personel-ders-verme-ve-egitim-alma-hareketlilikleri-basvurulari-2": "2026-12-15",
+      "https://www.marmara.edu.tr/notice/ulusal-staj-programi-2027-basvurulari-basladi": "2026-12-15"
     }
   }
 }
