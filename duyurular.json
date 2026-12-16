@@ -229,6 +229,11 @@
   "fbe.marmara.edu.tr": {
     "sayfa": [
       {
+        "baslik": "2026–2027 Eğitim-Öğretim Yılı Güz Dönemi İş Güvenliği ve Mühendislik Yönetimi Programları Final Sınav Takvimi",
+        "tarih": "16.12.2026",
+        "link": "https://fbe.marmara.edu.tr/notice/2026-2027-egitim-ogretim-yili-guz-donemi-is-guvenligi-ve-muhendislik-yonetimi-programlari-final-sinav-takvimi"
+      },
+      {
         "baslik": "Açık Erişim Uygulamaları ve DergiPark'ta Yeni Süreçler Etkinliği",
         "tarih": "26.10.2026",
         "link": "https://fbe.marmara.edu.tr/notice/acik-erisim-uygulamalari-ve-dergiparkta-yeni-surecler-etkinligi"
@@ -432,6 +437,16 @@
   "kariyermerkezi.marmara.edu.tr": {
     "sayfa": [
       {
+        "baslik": "Türk Hava Yolları Take-Off 101 Programı Duyurusu",
+        "tarih": "16.12.2026",
+        "link": "https://kariyermerkezi.marmara.edu.tr/notice/turk-hava-yollari-take-off-101-programi-duyurusu"
+      },
+      {
+        "baslik": "Fibabank Fintern Future Talent Programı Duyurusu",
+        "tarih": "16.12.2026",
+        "link": "https://kariyermerkezi.marmara.edu.tr/notice/fibabank-fintern-future-talent-programi-duyurusu"
+      },
+      {
         "baslik": "LCW Dream Mimari Konsept Tasarım Yarışması",
         "tarih": "14.12.2026",
         "link": "https://kariyermerkezi.marmara.edu.tr/notice/lcw-dream-mimari-konsept-tasarim-yarismasi"
@@ -495,16 +510,6 @@
         "baslik": "Halkbank Gençİz 2026: The Network Effect",
         "tarih": "27.11.2026",
         "link": "https://kariyermerkezi.marmara.edu.tr/notice/halkbank-genciz-2026-the-network-effect"
-      },
-      {
-        "baslik": "Görsel sanatlar ve sanat tarihi öğrencileriniz için iş fırsatı",
-        "tarih": "25.11.2026",
-        "link": "https://kariyermerkezi.marmara.edu.tr/notice/gorsel-sanatlar-ve-sanat-tarihi-ogrencileriniz-icin-is-firsati"
-      },
-      {
-        "baslik": "Beyçelik Gestamp Staj Programı",
-        "tarih": "25.11.2026",
-        "link": "https://kariyermerkezi.marmara.edu.tr/notice/beycelik-gestamp-staj-programi"
       }
     ],
     "gecmis": {
@@ -575,7 +580,9 @@
       "https://kariyermerkezi.marmara.edu.tr/notice/13-inovasyon-yarismasi-basvuru": "2026-12-08",
       "https://kariyermerkezi.marmara.edu.tr/notice/aselsan-a-yetenek-3-programi-basvuru": "2026-12-15",
       "https://kariyermerkezi.marmara.edu.tr/notice/birbirini-gelistiren-kadinlar-programi": "2026-12-15",
-      "https://kariyermerkezi.marmara.edu.tr/notice/women-in-energy-days": "2026-12-15"
+      "https://kariyermerkezi.marmara.edu.tr/notice/women-in-energy-days": "2026-12-15",
+      "https://kariyermerkezi.marmara.edu.tr/notice/beycelik-gestamp-staj-programi": "2026-12-16",
+      "https://kariyermerkezi.marmara.edu.tr/notice/gorsel-sanatlar-ve-sanat-tarihi-ogrencileriniz-icin-is-firsati": "2026-12-16"
     }
   },
   "mitto.marmara.edu.tr": {
@@ -1031,6 +1038,11 @@
   "uluslararasi.marmara.edu.tr": {
     "sayfa": [
       {
+        "baslik": "Erasmus KA171 Uluslararası Kredi Hareketliliği 2027 Başvuru Süreci Başlamıştır",
+        "tarih": "16.12.2026",
+        "link": "https://uluslararasi.marmara.edu.tr/notice/erasmus-ka171-uluslararasi-kredi-hareketliligi-2027-basvuru-sureci-baslamistir"
+      },
+      {
         "baslik": "ERASMUS+ KA131 PERSONEL EĞİTİM ALMA HAREKETLİLİĞİ BAŞVURU ÇAĞRISI",
         "tarih": "09.11.2026",
         "link": "https://uluslararasi.marmara.edu.tr/notice/erasmus-ka131-personel-egitim-alma-hareketliligi-basvuru-cagrisi-1"
@@ -1099,17 +1111,13 @@
         "baslik": "ERASMUS+ KA131 PERSONEL DERS VERME HAREKETLİLİĞİ BAŞVURU ÇAĞRISI",
         "tarih": "23.02.2026",
         "link": "https://uluslararasi.marmara.edu.tr/notice/erasmus-ka131-personel-ders-verme-hareketliligi-basvuru-cagrisi"
-      },
-      {
-        "baslik": "ERASMUS+ KA131 ÖĞRENCİ STAJ HAREKETLİLİĞİ BAŞVURU İLANI  (2025 PROJE DÖNEMİ)",
-        "tarih": "13.02.2026",
-        "link": "https://uluslararasi.marmara.edu.tr/notice/erasmus-ka131-ogrenci-staj-hareketliligi-basvuru-ilani-2025-proje-donemi"
       }
     ],
     "gecmis": {
       "https://uluslararasi.marmara.edu.tr/notice/erasmus-yabanci-dil-sinav-yerleri-1": "2026-11-02",
       "https://uluslararasi.marmara.edu.tr/notice/erasmus-yabanci-dil-sinav-sonuclari": "2026-11-09",
-      "https://uluslararasi.marmara.edu.tr/notice/marmara-universitesi-erasmus-ka131-ogrenci-ogrenim-hareketliligi-basvuru-cagrisi-2025-proje-donemi": "2026-11-09"
+      "https://uluslararasi.marmara.edu.tr/notice/marmara-universitesi-erasmus-ka131-ogrenci-ogrenim-hareketliligi-basvuru-cagrisi-2025-proje-donemi": "2026-11-09",
+      "https://uluslararasi.marmara.edu.tr/notice/erasmus-ka131-ogrenci-staj-hareketliligi-basvuru-ilani-2025-proje-donemi": "2026-12-16"
     }
   },
   "uzem.marmara.edu.tr": {
