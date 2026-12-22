@@ -438,6 +438,11 @@
   "kariyermerkezi.marmara.edu.tr": {
     "sayfa": [
       {
+        "baslik": "T.C. Kuzey Anadolu Kalkınma Ajansı Personel Alım İlanı",
+        "tarih": "22.12.2026",
+        "link": "https://kariyermerkezi.marmara.edu.tr/notice/tc-kuzey-anadolu-kalkinma-ajansi-personel-alim-ilani-1"
+      },
+      {
         "baslik": "Abdi İbrahim Tıbbi Tanıtım Temsilcisi Alımı",
         "tarih": "21.12.2026",
         "link": "https://kariyermerkezi.marmara.edu.tr/notice/abdi-ibrahim-tibbi-tanitim-temsilcisi-alimi"
@@ -506,11 +511,6 @@
         "baslik": "Sabancı Üni. Bilişim Günleri 2026 Etkinlik Duyurusu",
         "tarih": "02.12.2026",
         "link": "https://kariyermerkezi.marmara.edu.tr/notice/sabanci-uni-bilisim-gunleri-2026-etkinlik-duyurusu"
-      },
-      {
-        "baslik": "Turkcell Yarının Teknoloji Liderlerini Konuşuyoruz Webinar'ı",
-        "tarih": "02.12.2026",
-        "link": "https://kariyermerkezi.marmara.edu.tr/notice/turkcell-yarinin-teknoloji-liderlerini-konusuyoruz-webinari"
       }
     ],
     "gecmis": {
@@ -586,7 +586,8 @@
       "https://kariyermerkezi.marmara.edu.tr/notice/gorsel-sanatlar-ve-sanat-tarihi-ogrencileriniz-icin-is-firsati": "2026-12-16",
       "https://kariyermerkezi.marmara.edu.tr/notice/boyner-firmasinin-ogrencilerimiz-icin-part-time-is-firsatlari-hk": "2026-12-21",
       "https://kariyermerkezi.marmara.edu.tr/notice/halkbank-genciz-2026-the-network-effect": "2026-12-21",
-      "https://kariyermerkezi.marmara.edu.tr/notice/mavili-elektronik-dis-ticaret-personel-ilani-hk": "2026-12-21"
+      "https://kariyermerkezi.marmara.edu.tr/notice/mavili-elektronik-dis-ticaret-personel-ilani-hk": "2026-12-21",
+      "https://kariyermerkezi.marmara.edu.tr/notice/turkcell-yarinin-teknoloji-liderlerini-konusuyoruz-webinari": "2026-12-22"
     }
   },
   "mitto.marmara.edu.tr": {
@@ -761,6 +762,11 @@
   },
   "sks.marmara.edu.tr": {
     "sayfa": [
+      {
+        "baslik": "İŞKUR Gençlik Programı Kapsamında \"Bağımlılıkla Mücadele Eğitimi\" Eğitimi Verilmesi",
+        "tarih": "22.12.2026",
+        "link": "https://sks.marmara.edu.tr/notice/iskur-genclik-programi-kapsaminda-bagimlilikla-mucadele-egitimi-egitimi-verilmesi"
+      },
       {
         "baslik": "Üniversitemiz Yemekhaneleri Memnuniyet Anketi - 2026",
         "tarih": "10.12.2026",
