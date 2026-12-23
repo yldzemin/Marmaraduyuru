@@ -240,6 +240,11 @@
         "link": "https://fbe.marmara.edu.tr/notice/acik-erisim-uygulamalari-ve-dergiparkta-yeni-surecler-etkinligi"
       },
       {
+        "baslik": "7592 Sayılı Kanun Kapsamında Enstitümüze Af Yatay Geçiş İşlemleri",
+        "tarih": "31.08.2026",
+        "link": "https://fbe.marmara.edu.tr/notice/7592-sayili-kanun-kapsaminda-enstitumuze-af-yatay-gecis-islemleri"
+      },
+      {
         "baslik": "2026-2027 GÜZ DÖNEMİ DOKTORA YETERLİK SINAVLARI",
         "tarih": "19.08.2026",
         "link": "https://fbe.marmara.edu.tr/notice/2026-2027-guz-donemi-doktora-yeterlik-sinavlari"
@@ -438,6 +443,16 @@
   "kariyermerkezi.marmara.edu.tr": {
     "sayfa": [
       {
+        "baslik": "TimCo Dış Ticaret Firmasının İş İlanı",
+        "tarih": "23.12.2026",
+        "link": "https://kariyermerkezi.marmara.edu.tr/notice/timco-dis-ticaret-firmasinin-is-ilani"
+      },
+      {
+        "baslik": "Zheytin İş İlanı",
+        "tarih": "23.12.2026",
+        "link": "https://kariyermerkezi.marmara.edu.tr/notice/zheytin-is-ilani"
+      },
+      {
         "baslik": "T.C. Kuzey Anadolu Kalkınma Ajansı Personel Alım İlanı",
         "tarih": "22.12.2026",
         "link": "https://kariyermerkezi.marmara.edu.tr/notice/tc-kuzey-anadolu-kalkinma-ajansi-personel-alim-ilani-1"
@@ -501,16 +516,6 @@
         "baslik": "Yıldız Teknik Üniversitesi Ev Sahipliğinde Yapılacak Ceo Zirvesi Duyurusu",
         "tarih": "04.12.2026",
         "link": "https://kariyermerkezi.marmara.edu.tr/notice/yildiz-teknik-universitesi-ev-sahipliginde-yapilacak-ceo-zirvesi-duyurusu"
-      },
-      {
-        "baslik": "Milli Eğitim Bakanlığı 2026 Yılı 1416 Burs Başvuruları Açılmıştır",
-        "tarih": "04.12.2026",
-        "link": "https://kariyermerkezi.marmara.edu.tr/notice/milli-egitim-bakanligi-2026-yili-1416-burs-basvurulari-acilmistir"
-      },
-      {
-        "baslik": "Sabancı Üni. Bilişim Günleri 2026 Etkinlik Duyurusu",
-        "tarih": "02.12.2026",
-        "link": "https://kariyermerkezi.marmara.edu.tr/notice/sabanci-uni-bilisim-gunleri-2026-etkinlik-duyurusu"
       }
     ],
     "gecmis": {
@@ -587,7 +592,9 @@
       "https://kariyermerkezi.marmara.edu.tr/notice/boyner-firmasinin-ogrencilerimiz-icin-part-time-is-firsatlari-hk": "2026-12-21",
       "https://kariyermerkezi.marmara.edu.tr/notice/halkbank-genciz-2026-the-network-effect": "2026-12-21",
       "https://kariyermerkezi.marmara.edu.tr/notice/mavili-elektronik-dis-ticaret-personel-ilani-hk": "2026-12-21",
-      "https://kariyermerkezi.marmara.edu.tr/notice/turkcell-yarinin-teknoloji-liderlerini-konusuyoruz-webinari": "2026-12-22"
+      "https://kariyermerkezi.marmara.edu.tr/notice/turkcell-yarinin-teknoloji-liderlerini-konusuyoruz-webinari": "2026-12-22",
+      "https://kariyermerkezi.marmara.edu.tr/notice/milli-egitim-bakanligi-2026-yili-1416-burs-basvurulari-acilmistir": "2026-12-23",
+      "https://kariyermerkezi.marmara.edu.tr/notice/sabanci-uni-bilisim-gunleri-2026-etkinlik-duyurusu": "2026-12-23"
     }
   },
   "mitto.marmara.edu.tr": {
