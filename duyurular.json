@@ -443,6 +443,11 @@
   "kariyermerkezi.marmara.edu.tr": {
     "sayfa": [
       {
+        "baslik": "Unilever Türkiye Firmasının İş İlanı Duyurusu",
+        "tarih": "24.12.2026",
+        "link": "https://kariyermerkezi.marmara.edu.tr/notice/unilever-turkiye-firmasinin-is-ilani-duyurusu"
+      },
+      {
         "baslik": "TimCo Dış Ticaret Firmasının İş İlanı",
         "tarih": "23.12.2026",
         "link": "https://kariyermerkezi.marmara.edu.tr/notice/timco-dis-ticaret-firmasinin-is-ilani"
@@ -511,11 +516,6 @@
         "baslik": "Yapı Kredi Direkt Satış Yetkilisi Program Başvuruları Başladı",
         "tarih": "04.12.2026",
         "link": "https://kariyermerkezi.marmara.edu.tr/notice/yapi-kredi-direkt-satis-yetkilisi-program-basvurulari-basladi"
-      },
-      {
-        "baslik": "Yıldız Teknik Üniversitesi Ev Sahipliğinde Yapılacak Ceo Zirvesi Duyurusu",
-        "tarih": "04.12.2026",
-        "link": "https://kariyermerkezi.marmara.edu.tr/notice/yildiz-teknik-universitesi-ev-sahipliginde-yapilacak-ceo-zirvesi-duyurusu"
       }
     ],
     "gecmis": {
@@ -594,7 +594,8 @@
       "https://kariyermerkezi.marmara.edu.tr/notice/mavili-elektronik-dis-ticaret-personel-ilani-hk": "2026-12-21",
       "https://kariyermerkezi.marmara.edu.tr/notice/turkcell-yarinin-teknoloji-liderlerini-konusuyoruz-webinari": "2026-12-22",
       "https://kariyermerkezi.marmara.edu.tr/notice/milli-egitim-bakanligi-2026-yili-1416-burs-basvurulari-acilmistir": "2026-12-23",
-      "https://kariyermerkezi.marmara.edu.tr/notice/sabanci-uni-bilisim-gunleri-2026-etkinlik-duyurusu": "2026-12-23"
+      "https://kariyermerkezi.marmara.edu.tr/notice/sabanci-uni-bilisim-gunleri-2026-etkinlik-duyurusu": "2026-12-23",
+      "https://kariyermerkezi.marmara.edu.tr/notice/yildiz-teknik-universitesi-ev-sahipliginde-yapilacak-ceo-zirvesi-duyurusu": "2026-12-24"
     }
   },
   "mitto.marmara.edu.tr": {
