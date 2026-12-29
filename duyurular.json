@@ -352,6 +352,11 @@
   "fen.marmara.edu.tr": {
     "sayfa": [
       {
+        "baslik": "Prof. Dr. Caner DEĞER’e 2026 TÜBA-GEBİP Ödülü Takdim Edildi",
+        "tarih": "29.12.2026",
+        "link": "https://fen.marmara.edu.tr/notice/prof-dr-caner-degere-2026-tuba-gebip-odulu-takdim-edildi"
+      },
+      {
         "baslik": "Bilim, Sanayi ve Teknoloji Günleri-2026",
         "tarih": "08.12.2026",
         "link": "https://fen.marmara.edu.tr/notice/bilim-sanayi-ve-teknoloji-gunleri-2026"
@@ -362,9 +367,9 @@
         "link": "https://fen.marmara.edu.tr/notice/2026-2027-guz-yariyili-ara-sinav-mazeret-basvuru-sonuclari"
       },
       {
-        "baslik": "Doç. Dr. Caner DEĞER’e 2026 TÜBA-GEBİP Ödülü",
+        "baslik": "Prof. Dr. Caner DEĞER’e 2026 TÜBA-GEBİP Ödülü",
         "tarih": "01.12.2026",
-        "link": "https://fen.marmara.edu.tr/notice/doc-dr-caner-degere-2026-tuba-gebip-odulu"
+        "link": "https://fen.marmara.edu.tr/notice/prof-dr-caner-degere-2026-tuba-gebip-odulu"
       },
       {
         "baslik": "2026–2027 Güz Yarıyılı Ara Sınav Mazeret Başvuruları",
@@ -420,11 +425,6 @@
         "baslik": "2026-2027 Zorunlu Yabancı Dil (ZYD) Muafiyet Sınavı",
         "tarih": "20.09.2026",
         "link": "https://fen.marmara.edu.tr/notice/2026-2027-zorunlu-yabanci-dil-zyd-muafiyet-sinavi"
-      },
-      {
-        "baslik": "Sektör Kampüste İş Birliği Protokolü Kapsamında Açılan MTH4029 Dersi Hakkında Duyuru",
-        "tarih": "17.09.2026",
-        "link": "https://fen.marmara.edu.tr/notice/sektor-kampuste-is-birligi-protokolu-kapsaminda-acilan-mth4029-dersi-hakkinda-duyuru"
       }
     ],
     "gecmis": {
@@ -437,11 +437,18 @@
       "https://fen.marmara.edu.tr/notice/2026-2027-tev-universite-egitim-bursu-basvurulari": "2026-12-02",
       "https://fen.marmara.edu.tr/notice/iv-uluslararasi-kbrn-kongresi": "2026-12-02",
       "https://fen.marmara.edu.tr/notice/2026-2027-egitim-ogretim-yili-yemek-bursu-basvurulari": "2026-12-08",
-      "https://fen.marmara.edu.tr/notice/mcwa-2026-matematik-bolumumuz-ev-sahipliginde-gerceklestirildi": "2026-12-08"
+      "https://fen.marmara.edu.tr/notice/mcwa-2026-matematik-bolumumuz-ev-sahipliginde-gerceklestirildi": "2026-12-08",
+      "https://fen.marmara.edu.tr/notice/doc-dr-caner-degere-2026-tuba-gebip-odulu": "2026-12-29",
+      "https://fen.marmara.edu.tr/notice/sektor-kampuste-is-birligi-protokolu-kapsaminda-acilan-mth4029-dersi-hakkinda-duyuru": "2026-12-29"
     }
   },
   "kariyermerkezi.marmara.edu.tr": {
     "sayfa": [
+      {
+        "baslik": "Anadolu Sigorta - Gençlik Senatosu Young Vision",
+        "tarih": "29.12.2026",
+        "link": "https://kariyermerkezi.marmara.edu.tr/notice/anadolu-sigorta-genclik-senatosu-young-vision"
+      },
       {
         "baslik": "Türkiye Disleksi Vakfı (TÜDİV) | Gönüllü Stajyer Duyurusu: Kurumsal İletişim, Etkinlik ve Topluluk Ekipleri",
         "tarih": "28.12.2026",
@@ -511,11 +518,6 @@
         "baslik": "Türkiye Disleksi Vakfı (TÜDİV) | Gönüllü Stajyer Duyurusu",
         "tarih": "14.12.2026",
         "link": "https://kariyermerkezi.marmara.edu.tr/notice/turkiye-disleksi-vakfi-tudiv-gonullu-stajyer-duyurusu"
-      },
-      {
-        "baslik": "Turkcell Yarının Teknoloji Liderleri Yarışması",
-        "tarih": "14.12.2026",
-        "link": "https://kariyermerkezi.marmara.edu.tr/notice/turkcell-yarinin-teknoloji-liderleri-yarismasi"
       }
     ],
     "gecmis": {
@@ -598,7 +600,8 @@
       "https://kariyermerkezi.marmara.edu.tr/notice/yildiz-teknik-universitesi-ev-sahipliginde-yapilacak-ceo-zirvesi-duyurusu": "2026-12-24",
       "https://kariyermerkezi.marmara.edu.tr/notice/coca-cola-firmasinin-engineer-your-path-programi-icin-basvurular-basladi": "2026-12-25",
       "https://kariyermerkezi.marmara.edu.tr/notice/yapi-kredi-direkt-satis-yetkilisi-program-basvurulari-basladi": "2026-12-25",
-      "https://kariyermerkezi.marmara.edu.tr/notice/kariyer-merkezi-burda-bebek-etkinlik-duyurusu": "2026-12-28"
+      "https://kariyermerkezi.marmara.edu.tr/notice/kariyer-merkezi-burda-bebek-etkinlik-duyurusu": "2026-12-28",
+      "https://kariyermerkezi.marmara.edu.tr/notice/turkcell-yarinin-teknoloji-liderleri-yarismasi": "2026-12-29"
     }
   },
   "mitto.marmara.edu.tr": {
