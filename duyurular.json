@@ -106,33 +106,17 @@
         "link": "https://bapko.marmara.edu.tr/notice/2026-yili-mali-yil-sonu-kapanis-islemleri-hakkinda-duyuru"
       },
       {
-        "baslik": "BAPSİS Kullanımına Yönelik Bilgilendirme Eğitimi Gerçekleştirildi",
-        "tarih": "14.10.2026",
-        "link": "https://bapko.marmara.edu.tr/notice/bapsis-kullanimina-yonelik-bilgilendirme-egitimi-gerceklestirildi"
-      },
-      {
-        "baslik": "2026 YILI BAP PROJELERİ BAŞVURU LİMİTLERİ",
-        "tarih": "13.01.2026",
-        "link": "https://bapko.marmara.edu.tr/notice/2026-yili-bap-projeleri-basvuru-limitleri"
-      },
-      {
         "baslik": "UFUK AVRUPA PROJELERİ EĞİTİM SUNUMU",
         "tarih": "30.05.2025",
         "link": "https://bapko.marmara.edu.tr/notice/ufuk-avrupa-projeleri-egitim-sunumu"
-      },
-      {
-        "baslik": "ETİL ALKOL VE METANOL ALIMLARI HAKKINDA",
-        "tarih": "19.11.2024",
-        "link": "https://bapko.marmara.edu.tr/notice/etil-alkol-ve-metanol-alimlari-hakkinda"
-      },
-      {
-        "baslik": "PROJELERDE BURSİYER ÇALIŞTIRILMASINA İLİŞKİN ESASLAR",
-        "tarih": "04.11.2024",
-        "link": "https://bapko.marmara.edu.tr/notice/projelerde-bursiyer-calistirilmasina-iliskin-esaslar"
       }
     ],
     "gecmis": {
-      "https://bapko.marmara.edu.tr/notice/adep-ve-nap-projeleri-2027-basvuru-cagrisi": "2026-11-27"
+      "https://bapko.marmara.edu.tr/notice/adep-ve-nap-projeleri-2027-basvuru-cagrisi": "2026-11-27",
+      "https://bapko.marmara.edu.tr/notice/2026-yili-bap-projeleri-basvuru-limitleri": "2026-12-31",
+      "https://bapko.marmara.edu.tr/notice/bapsis-kullanimina-yonelik-bilgilendirme-egitimi-gerceklestirildi": "2026-12-31",
+      "https://bapko.marmara.edu.tr/notice/etil-alkol-ve-metanol-alimlari-hakkinda": "2026-12-31",
+      "https://bapko.marmara.edu.tr/notice/projelerde-bursiyer-calistirilmasina-iliskin-esaslar": "2026-12-31"
     }
   },
   "eng.marmara.edu.tr": {
@@ -245,16 +229,6 @@
         "link": "https://fbe.marmara.edu.tr/notice/7592-sayili-kanun-kapsaminda-enstitumuze-af-yatay-gecis-islemleri"
       },
       {
-        "baslik": "2026-2027 GÜZ DÖNEMİ DOKTORA YETERLİK SINAVLARI",
-        "tarih": "19.08.2026",
-        "link": "https://fbe.marmara.edu.tr/notice/2026-2027-guz-donemi-doktora-yeterlik-sinavlari"
-      },
-      {
-        "baslik": "7592 SAYILI KANUN KAPSAMINDA ÜNİVERSİTEMİZE AF BAŞVURUSU YAPACAK ADAYLARIN DİKKATİNE",
-        "tarih": "11.08.2026",
-        "link": "https://fbe.marmara.edu.tr/notice/7592-sayili-kanun-kapsaminda-universitemize-af-basvurusu-yapacak-adaylarin-dikkatine"
-      },
-      {
         "baslik": "Mezunlarımızın Dikkatine YÖKSİS bilgilerinin güncellenmesi",
         "tarih": "29.03.2021",
         "link": "https://fbe.marmara.edu.tr/notice/mezunlarimizin-dikkatine-yoksis-bilgilerinin-guncellenmesi-3"
@@ -266,7 +240,9 @@
       }
     ],
     "gecmis": {
-      "https://fbe.marmara.edu.tr/notice/2026-2027-egitim-ogretim-yili-guz-donemi-is-guvenligi-ve-muhendislik-yonetimi-programlari-ara-sinav-takvimi": "2026-11-23"
+      "https://fbe.marmara.edu.tr/notice/2026-2027-egitim-ogretim-yili-guz-donemi-is-guvenligi-ve-muhendislik-yonetimi-programlari-ara-sinav-takvimi": "2026-11-23",
+      "https://fbe.marmara.edu.tr/notice/2026-2027-guz-donemi-doktora-yeterlik-sinavlari": "2026-12-31",
+      "https://fbe.marmara.edu.tr/notice/7592-sayili-kanun-kapsaminda-universitemize-af-basvurusu-yapacak-adaylarin-dikkatine": "2026-12-31"
     }
   },
   "fef.marmara.edu.tr": {
@@ -1184,11 +1160,6 @@
         "link": "https://www.marmara.edu.tr/notice/ulusal-staj-programi-basvuru-suresi-uzatimi-hk"
       },
       {
-        "baslik": "2026 Yılı 1416 Bursları Başvuru Duyurusu",
-        "tarih": "09.12.2026",
-        "link": "https://www.marmara.edu.tr/notice/2026-yili-1416-burslari-basvuru-duyurusu"
-      },
-      {
         "baslik": "7592 Sayılı Kanun Kapsamında Üniversitemize Af Yatay Geçiş İşlemleri",
         "tarih": "24.09.2026",
         "link": "https://oidb.marmara.edu.tr/notice/7592-sayili-kanun-kapsaminda-universitemize-af-yatay-gecis-islemleri"
@@ -1207,11 +1178,6 @@
         "baslik": "7592 SAYILI KANUN KAPSAMINDA ÜNİVERSİTEMİZE AF BAŞVURUSU YAPACAK ADAYLARIN DİKKATİNE",
         "tarih": "11.08.2026",
         "link": "https://oidb.marmara.edu.tr/notice/7592-sayili-kanun-kapsaminda-universitemize-af-basvurusu-yapacak-adaylarin-dikkatine"
-      },
-      {
-        "baslik": "2025 Yılı Kurum İç Değerlendirme Raporu",
-        "tarih": "17.04.2026",
-        "link": "https://www.marmara.edu.tr/dosya/www/rapor/2025%20yili%20KIDR.pdf?_t=1776403698"
       },
       {
         "baslik": "M.Ü. 2025 Yılı İdare Faaliyet Raporu",
@@ -1240,7 +1206,9 @@
       "https://www.marmara.edu.tr/notice/erasmus-program-ulkeleri-avrupa-ici-ka131-personel-ders-verme-ve-egitim-alma-hareketlilikleri-basvurulari-2": "2026-12-15",
       "https://www.marmara.edu.tr/notice/ulusal-staj-programi-2027-basvurulari-basladi": "2026-12-15",
       "https://oidb.marmara.edu.tr/notice/2026-zorunlu-yabanci-dil-hazirlik-siniflarinda-basarisiz-olan-ogrencilerin-turkce-ogretim-yapan-yuksekogretim-programlarina-kayit-islemleri-osym": "2026-12-21",
-      "https://www.marmara.edu.tr/dosya/www/toplumail/2026/ARALIK26/Duyuru.jpeg?_t=1796208010 | Milli Teknoloji Uzmanlık Programları Başlıyor": "2026-12-21"
+      "https://www.marmara.edu.tr/dosya/www/toplumail/2026/ARALIK26/Duyuru.jpeg?_t=1796208010 | Milli Teknoloji Uzmanlık Programları Başlıyor": "2026-12-21",
+      "https://www.marmara.edu.tr/dosya/www/rapor/2025%20yili%20KIDR.pdf?_t=1776403698 | 2025 Yılı Kurum İç Değerlendirme Raporu": "2026-12-31",
+      "https://www.marmara.edu.tr/notice/2026-yili-1416-burslari-basvuru-duyurusu": "2026-12-31"
     }
   }
 }
