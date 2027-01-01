@@ -753,11 +753,6 @@
   "sks.marmara.edu.tr": {
     "sayfa": [
       {
-        "baslik": "İŞKUR Gençlik Programı Kapsamında \"Bağımlılıkla Mücadele Eğitimi\" Eğitimi Verilmesi",
-        "tarih": "22.12.2026",
-        "link": "https://sks.marmara.edu.tr/notice/iskur-genclik-programi-kapsaminda-bagimlilikla-mucadele-egitimi-egitimi-verilmesi"
-      },
-      {
         "baslik": "Üniversitemiz Yemekhaneleri Memnuniyet Anketi - 2026",
         "tarih": "10.12.2026",
         "link": "https://sks.marmara.edu.tr/notice/universitemiz-yemekhaneleri-memnuniyet-anketi-2026"
@@ -772,7 +767,8 @@
       "https://sks.marmara.edu.tr/notice/iskur-genclik-programi-asil-listeleri-noter-kurasiyla-belirlendi": "2026-11-21",
       "https://sks.marmara.edu.tr/notice/iskur-genclik-programi-yedek-listeler-belirlendi": "2026-11-28",
       "https://sks.marmara.edu.tr/notice/avrupanin-zirvesinde-bir-marmara-firtinasi-tiranda-tarihi-sampiyonluk": "2026-12-06",
-      "https://sks.marmara.edu.tr/notice/iskur-genclik-programi-kapsaminda-temel-is-sagligi-ve-guvenligi-egitimi-verilmesi": "2026-12-11"
+      "https://sks.marmara.edu.tr/notice/iskur-genclik-programi-kapsaminda-temel-is-sagligi-ve-guvenligi-egitimi-verilmesi": "2026-12-11",
+      "https://sks.marmara.edu.tr/notice/iskur-genclik-programi-kapsaminda-bagimlilikla-mucadele-egitimi-egitimi-verilmesi": "2027-01-01"
     }
   },
   "sustainability.marmara.edu.tr": {
@@ -1165,24 +1161,9 @@
         "link": "https://oidb.marmara.edu.tr/notice/7592-sayili-kanun-kapsaminda-universitemize-af-yatay-gecis-islemleri"
       },
       {
-        "baslik": "İkamet İzni Başvuru Belgelerinin Teslimi Hakkında Duyuru / Residence Permit Application Document Submission",
-        "tarih": "24.09.2026",
-        "link": "https://oidb.marmara.edu.tr/notice/ikamet-izni-basvuru-belgelerinin-teslimi-hakkinda-residence-permit-application-document-submission"
-      },
-      {
         "baslik": "7592 SAYILI KANUN KAPSAMINDA ÜNİVERSİTEMİZE AF KAYIT İŞLEMLERİ",
         "tarih": "10.09.2026",
         "link": "https://oidb.marmara.edu.tr/notice/7592-sayili-kanun-kapsaminda-universitemize-af-kayit-islemleri"
-      },
-      {
-        "baslik": "7592 SAYILI KANUN KAPSAMINDA ÜNİVERSİTEMİZE AF BAŞVURUSU YAPACAK ADAYLARIN DİKKATİNE",
-        "tarih": "11.08.2026",
-        "link": "https://oidb.marmara.edu.tr/notice/7592-sayili-kanun-kapsaminda-universitemize-af-basvurusu-yapacak-adaylarin-dikkatine"
-      },
-      {
-        "baslik": "M.Ü. 2025 Yılı İdare Faaliyet Raporu",
-        "tarih": "27.02.2026",
-        "link": "https://sgdb.marmara.edu.tr/dosya/sgdb/raporlar/faaliyetraporlari/M.%C3%9C.%202025%20Y%C4%B1l%C4%B1%20%C4%B0dare%20Faaliyet%20Raporu.pdf"
       },
       {
         "baslik": "Uluslararası  Uzay  Kongresi  (IAC  2026)",
@@ -1208,7 +1189,10 @@
       "https://oidb.marmara.edu.tr/notice/2026-zorunlu-yabanci-dil-hazirlik-siniflarinda-basarisiz-olan-ogrencilerin-turkce-ogretim-yapan-yuksekogretim-programlarina-kayit-islemleri-osym": "2026-12-21",
       "https://www.marmara.edu.tr/dosya/www/toplumail/2026/ARALIK26/Duyuru.jpeg?_t=1796208010 | Milli Teknoloji Uzmanlık Programları Başlıyor": "2026-12-21",
       "https://www.marmara.edu.tr/dosya/www/rapor/2025%20yili%20KIDR.pdf?_t=1776403698 | 2025 Yılı Kurum İç Değerlendirme Raporu": "2026-12-31",
-      "https://www.marmara.edu.tr/notice/2026-yili-1416-burslari-basvuru-duyurusu": "2026-12-31"
+      "https://www.marmara.edu.tr/notice/2026-yili-1416-burslari-basvuru-duyurusu": "2026-12-31",
+      "https://oidb.marmara.edu.tr/notice/7592-sayili-kanun-kapsaminda-universitemize-af-basvurusu-yapacak-adaylarin-dikkatine": "2027-01-01",
+      "https://oidb.marmara.edu.tr/notice/ikamet-izni-basvuru-belgelerinin-teslimi-hakkinda-residence-permit-application-document-submission": "2027-01-01",
+      "https://sgdb.marmara.edu.tr/dosya/sgdb/raporlar/faaliyetraporlari/M.%C3%9C.%202025%20Y%C4%B1l%C4%B1%20%C4%B0dare%20Faaliyet%20Raporu.pdf | M.Ü. 2025 Yılı İdare Faaliyet Raporu": "2027-01-01"
     }
   }
 }
